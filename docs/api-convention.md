@@ -4,7 +4,7 @@
 
 ## 1. 주소와 메서드
 
-- 주소는 `/api/v1`로 시작하고, 복수 명사와 소문자, 하이픈(`-`)을 씁니다. 예: `/api/v1/running-records`
+- 주소는 `/api`로 시작하고, 복수 명사와 소문자, 하이픈(`-`)을 씁니다. 예: `/api/v1/running-records`
 - 주소에 동사를 넣지 않습니다. 예: `/verify-record` 대신 `POST /verifications`
 - 로그인한 사용자 본인의 정보는 `/users/me` 아래에 둡니다.
 
